@@ -1,0 +1,15 @@
+{
+  "kind": "symbolic identities only",
+  "Bessel_growing_monodromy_linear_coefficient": "-I*pi",
+  "large_common_time_power": "alpha + beta + 7*h/2 + 11",
+  "quartic_vertex_nonzero_polynomial_coefficient": {
+    "monomial": "g12*w1**3*w2",
+    "value": -3
+  },
+  "balanced_profile_log_kernel": "m!n!/(A^(m+1)*B^(n+1))",
+  "restricted_path_exponents": {
+    "balanced": "7*h/2",
+    "unbalanced": "5*h/2"
+  },
+  "all_pass": true
+}

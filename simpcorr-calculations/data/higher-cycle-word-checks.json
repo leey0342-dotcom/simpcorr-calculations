@@ -1,0 +1,1623 @@
+{
+  "all_pass": true,
+  "total_checks": 316,
+  "checks": [
+    {
+      "name": "negative-Laurent-target-poles-zero-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-3",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-6",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-7",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-8",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-9",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-10",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-11",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-12",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-13",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-14",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-15",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-16",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-4-17",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "full-cycle-leading-target-survives-4",
+      "passed": true,
+      "kind": "symbolically verified",
+      "collected_words": 192
+    },
+    {
+      "name": "number-of-supplier-orders-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-geometric-point-empty-character-zero-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "nonzero-C-leading-target-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "negative-Laurent-target-poles-zero-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-3",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-6",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-7",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-8",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-9",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-10",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-11",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-12",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-13",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-14",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-15",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-16",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-17",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-18",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-19",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-20",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-21",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-22",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-23",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-24",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-25",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-26",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-27",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-28",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-29",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-30",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-31",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-32",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-33",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-34",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-35",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-36",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-37",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-38",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-39",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-40",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-41",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-42",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-43",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-44",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-45",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-46",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-47",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-48",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-49",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-50",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-51",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-52",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-53",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-54",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-55",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-56",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-57",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-58",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-59",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-60",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-61",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-62",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-63",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-64",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-65",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-66",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-67",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-68",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-69",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-70",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-71",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-72",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-73",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-74",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-75",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-76",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-77",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-78",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-79",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-80",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-81",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-82",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-83",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-84",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-85",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-86",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-87",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-88",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-89",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-90",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-91",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-92",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-93",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-94",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-95",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-96",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-97",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-98",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-99",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-100",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-101",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-102",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-103",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-104",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-105",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-106",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-107",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-108",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-109",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-110",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-111",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-112",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-113",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-114",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-115",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-116",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-117",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-118",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-119",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-120",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-121",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-122",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-123",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-124",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-125",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-126",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-127",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-128",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-129",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-130",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-131",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-132",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-133",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-134",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-135",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-136",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-137",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-138",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-139",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-140",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-141",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-142",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-143",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-144",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-145",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-146",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-147",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-148",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-149",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-150",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-151",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-152",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-153",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-154",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-155",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-156",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-157",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-158",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-159",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-160",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-161",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-162",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-163",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-164",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-165",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-166",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-167",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-168",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-169",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-170",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-171",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-172",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-173",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-174",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-175",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-176",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-177",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-178",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-179",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-180",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-181",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-182",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-183",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-184",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-185",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-186",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-187",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-188",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-189",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-190",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-191",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-192",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-193",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-194",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-195",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-196",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-197",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-198",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-199",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-200",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-201",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-202",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-203",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-204",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-205",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-206",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-207",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-208",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-209",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-210",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-211",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-212",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-213",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-214",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-215",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-216",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-217",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-218",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-219",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-220",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-221",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-222",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-223",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-224",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-225",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-226",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-227",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-228",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-229",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-230",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-231",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-232",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-233",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-234",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-235",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-236",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-237",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-238",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-239",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-240",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-241",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-242",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-243",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-244",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-245",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-246",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-247",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-248",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-249",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-250",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-251",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-252",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-253",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-254",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-255",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-256",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-257",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-258",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-259",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-260",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-261",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-262",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-263",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-264",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-265",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-266",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-267",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-268",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-269",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-270",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-271",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-272",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-273",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-274",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-275",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-276",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-277",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-278",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-279",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-280",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-281",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-282",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-283",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-284",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-285",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-286",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "only-uncut-L-supplier-5-287",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "full-cycle-leading-target-survives-5",
+      "passed": true,
+      "kind": "symbolically verified",
+      "collected_words": 9216
+    },
+    {
+      "name": "number-of-supplier-orders-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-geometric-point-empty-character-zero-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "nonzero-C-leading-target-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    }
+  ],
+  "models": [
+    {
+      "V": 4,
+      "critical_alpha": "1/4",
+      "suppliers": 18,
+      "native_word_counts": [
+        16,
+        184,
+        1312
+      ],
+      "W0_collected_target_words": 192,
+      "first_W": 0,
+      "first_C": 0,
+      "file": "cycle4-target-words.json.gz",
+      "sha256": "b95eb40d8ac23f205ad3999734d982093f008aa6fb10186c423b572e67511815"
+    },
+    {
+      "V": 5,
+      "critical_alpha": "2/5",
+      "suppliers": 288,
+      "native_word_counts": [
+        96,
+        1584,
+        15792
+      ],
+      "W0_collected_target_words": 9216,
+      "first_W": 0,
+      "first_C": 1,
+      "file": "cycle5-target-words.json.gz",
+      "sha256": "c3e391258da4c8b33e4b58aa84f3d19b34ec80c7a9f8976452d685bdf0b498eb"
+    }
+  ],
+  "exact_sector_identity": "P_L C_alpha=[1+(-1)^V exp(i*pi*V*alpha)] P_L W_alpha",
+  "source_sha256": "f4f9082a3a884b97a43885ca083b8b64874536269599502685a0ca1bf9f3064b",
+  "scope": "Formal retained words of the full amplitudes, selected-letter projection only. Not proof of K3/CY class independence."
+}

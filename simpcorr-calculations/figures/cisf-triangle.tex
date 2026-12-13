@@ -1,0 +1,48 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\definecolor{directblue}{HTML}{21618C}
+\definecolor{imageorange}{HTML}{B45124}
+\definecolor{acceptgreen}{HTML}{276449}
+\definecolor{rejectred}{HTML}{A12C32}
+\tikzset{vertex/.style={circle,fill=directblue,draw=white,line width=.5pt,inner sep=2.9pt},
+ direct/.style={draw=directblue,line width=1.2pt},
+ image/.style={draw=imageorange,line width=1.2pt,dashed}}
+\newcommand{\trianglepanel}[8]{%
+ \begin{scope}[xshift=#1cm,yshift=#2cm]
+ \ifnum#3=0 \draw[direct] (0,0)--(.95,1.55);\else\draw[image] (0,0)--(.95,1.55);\fi
+ \ifnum#4=0 \draw[direct] (.95,1.55)--(1.9,0);\else\draw[image] (.95,1.55)--(1.9,0);\fi
+ \ifnum#5=0 \draw[direct] (0,0)--(1.9,0);\else\draw[image] (0,0)--(1.9,0);\fi
+ \node[vertex,label=below:{$1,+$}] at (0,0) {};
+ \ifnum#6=1 \node[vertex,label=above:{$2,+$}] at (.95,1.55) {};
+ \else\node[vertex,fill=imageorange,label=above:{$2,-$}] at (.95,1.55) {};\fi
+ \ifnum#7=1 \node[vertex,label=below:{$3,+$}] at (1.9,0) {};
+ \else\node[vertex,fill=imageorange,label=below:{$3,-$}] at (1.9,0) {};\fi
+ \node[align=center] at (.95,-.65) {$I=#8$};
+ \end{scope}}
+\begin{document}
+\begin{tikzpicture}[font=\small]
+\node[text=acceptgreen,font=\bfseries] at (6.2,2.6) {All four allowed cuts (fix $c_1=+1$)};
+\trianglepanel{0}{0}{0}{0}{0}{1}{1}{\varnothing}
+\trianglepanel{3.5}{0}{0}{1}{1}{1}{0}{\{13,23\}}
+\trianglepanel{7}{0}{1}{1}{0}{0}{1}{\{12,23\}}
+\trianglepanel{10.5}{0}{1}{0}{1}{0}{0}{\{12,13\}}
+\draw[black!20] (-.6,-1.4)--(13,-1.4);
+\foreach \shift/\all in {2.6/0,8/1}{
+ \begin{scope}[xshift=\shift cm,yshift=-3.8cm]
+  \draw[image] (0,0)--(.95,1.55);
+  \ifnum\all=0
+   \draw[direct] (.95,1.55)--(1.9,0)--(0,0);
+   \node at (.95,-.65) {$I=\{12\}$};
+  \else
+   \draw[image] (.95,1.55)--(1.9,0)--(0,0);
+   \node at (.95,-.65) {$I=\{12,13,23\}$};
+  \fi
+  \node[vertex,fill=black!40,label=left:{$1$}] at (0,0) {};
+  \node[vertex,fill=black!40,label=above:{$2$}] at (.95,1.55) {};
+  \node[vertex,fill=black!40,label=right:{$3$}] at (1.9,0) {};
+  \node[text=rejectred,font=\bfseries] at (.95,-1.2) {Forbidden};
+ \end{scope}
+}
+\end{tikzpicture}
+\end{document}

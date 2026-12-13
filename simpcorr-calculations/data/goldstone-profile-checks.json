@@ -1,0 +1,140 @@
+{
+  "all_pass": true,
+  "total_checks": 13,
+  "checks": [
+    {
+      "name": "U-incomplete-beta-with-integer-leaf-elementary",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "balanced-total-integer-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-0-1/4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-0-2/5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-0-2/3",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "balanced-total-integer-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-1-1/4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-1-2/5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-1-2/3",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "balanced-total-integer-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-2-1/4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-2-2/5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "B-rational-cover-2-2/3",
+      "passed": true,
+      "kind": "symbolically verified"
+    }
+  ],
+  "exact_U": "Every ordered primitive has twists (8+j+alpha,3),j=0,1,2, or their reversal. Its incomplete beta has an integer exponent and is elementary in kinematics for arbitrary alpha, up to scalar Gamma constants.",
+  "exact_B": "Twists (8+j+alpha,3-alpha) have integer total11+j. For rational alpha, the Euler integrand rationalizes by u=v^denominator(alpha), giving genus-zero rational/logarithmic functions.",
+  "scope": "Complete original five-point exchange at exact h=e=0, including local completion. Neither finite rational profile produces a positive-genus primitive at this graph. Higher graphs and exact finite-h modes are separate.",
+  "examples": [
+    {
+      "root_power": "8+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "1/4",
+      "cover_degree": 4,
+      "rational_integrand": "4*v**32/(a*v**4 + b)**11"
+    },
+    {
+      "root_power": "8+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "2/5",
+      "cover_degree": 5,
+      "rational_integrand": "5*v**41/(a*v**5 + b)**11"
+    },
+    {
+      "root_power": "8+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "2/3",
+      "cover_degree": 3,
+      "rational_integrand": "3*v**25/(a*v**3 + b)**11"
+    },
+    {
+      "root_power": "9+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "1/4",
+      "cover_degree": 4,
+      "rational_integrand": "4*v**36/(a*v**4 + b)**12"
+    },
+    {
+      "root_power": "9+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "2/5",
+      "cover_degree": 5,
+      "rational_integrand": "5*v**46/(a*v**5 + b)**12"
+    },
+    {
+      "root_power": "9+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "2/3",
+      "cover_degree": 3,
+      "rational_integrand": "3*v**28/(a*v**3 + b)**12"
+    },
+    {
+      "root_power": "10+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "1/4",
+      "cover_degree": 4,
+      "rational_integrand": "4*v**40/(a*v**4 + b)**13"
+    },
+    {
+      "root_power": "10+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "2/5",
+      "cover_degree": 5,
+      "rational_integrand": "5*v**51/(a*v**5 + b)**13"
+    },
+    {
+      "root_power": "10+alpha",
+      "leaf_power": "3-alpha",
+      "alpha": "2/3",
+      "cover_degree": 3,
+      "rational_integrand": "3*v**31/(a*v**3 + b)**13"
+    }
+  ],
+  "source_sha256": "fc90245c83578d15505bffb1c3fd68a823222131720d47efabfaea2ca3e85914"
+}

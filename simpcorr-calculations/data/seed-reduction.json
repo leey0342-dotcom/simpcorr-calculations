@@ -1,0 +1,42 @@
+{
+  "two_time": "s*t*F((s, t), (a, b))/(a*b) + (a*s - b*t)*F((s + t,), (a + b,))/(a*b*(a + b))",
+  "three_time_middle": "(t*F((s, t, u), (a, b, c)) - F((s, t + u), (a, b + c)) + F((s + t, u), (a + b, c)))/b",
+  "cayley": [
+    [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "toric_relation": [
+    1,
+    0,
+    -1,
+    -1,
+    1
+  ],
+  "quadrature_absolute_error": "4.53224e-47"
+}

@@ -1,0 +1,213 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "rolling_rescaling_removes_inverse_square_potential",
+      "passed": true
+    },
+    {
+      "name": "rolling_rescaling_friction",
+      "passed": true
+    },
+    {
+      "name": "rolling_first_derivatives",
+      "passed": true
+    },
+    {
+      "name": "rolling_effective_potential_sign",
+      "passed": true
+    },
+    {
+      "name": "rolling_direct_Hankel_branch_odd_0.6666666666666666666666666666666666666666666666666666666666666666666667",
+      "passed": true,
+      "kind": "70-digit direct mode-continuation check",
+      "error": "4.527839539413356183754559645443895890341265599069569094791307444967751e-72"
+    },
+    {
+      "name": "rolling_direct_Hankel_branch_odd_1.6",
+      "passed": true,
+      "kind": "70-digit direct mode-continuation check",
+      "error": "5.659799424266695229693199556804869862926581998836961368489134306209688e-73"
+    },
+    {
+      "name": "rolling_bulk_branch_sum",
+      "passed": true,
+      "coefficients": {
+        "0": "-3",
+        "1": "3",
+        "2": "3",
+        "3": "1",
+        "4": "3",
+        "5": "1",
+        "6": "1",
+        "7": "-9"
+      }
+    },
+    {
+      "name": "Goldstone_Bessel_discontinuity",
+      "passed": true
+    },
+    {
+      "name": "Goldstone_common_time_exponent",
+      "passed": true
+    },
+    {
+      "name": "restricted_path_B_1",
+      "passed": true
+    },
+    {
+      "name": "restricted_path_U_1",
+      "passed": true
+    },
+    {
+      "name": "restricted_path_B_2",
+      "passed": true
+    },
+    {
+      "name": "restricted_path_U_2",
+      "passed": true
+    },
+    {
+      "name": "complete_local_polynomial_independent_extraction",
+      "passed": true,
+      "value": "24*x*(x + 1)*(2*x + 1)*(y - z)"
+    },
+    {
+      "name": "finite_Goldstone_soft_threshold",
+      "passed": true,
+      "tensor": "-640*I",
+      "channels": {
+        "(0, 1)": "4",
+        "(0, 2)": "-16",
+        "(0, 3)": "-2 - 4*sqrt(2)*I",
+        "(0, 4)": "6 + 4*sqrt(2)*I",
+        "(1, 2)": "4",
+        "(1, 3)": "4",
+        "(1, 4)": "-20",
+        "(2, 3)": "-2 + 4*sqrt(2)*I",
+        "(2, 4)": "6 - 4*sqrt(2)*I",
+        "(3, 4)": "-8"
+      }
+    },
+    {
+      "name": "inhomogeneous_rational_ansatz_inconsistent",
+      "passed": true,
+      "equations": [
+        "25*B - 81/4",
+        "-16*A - 285*B/4 + 243/4",
+        "145*A/4 + 133*B/2 - 243/4",
+        "-81*A/4 - 81*B/4 + 81/4"
+      ]
+    },
+    {
+      "name": "3F2_recurrence_1",
+      "passed": true
+    },
+    {
+      "name": "3F2_recurrence_2",
+      "passed": true
+    },
+    {
+      "name": "3F2_recurrence_3",
+      "passed": true
+    },
+    {
+      "name": "3F2_recurrence_4",
+      "passed": true
+    },
+    {
+      "name": "3F2_recurrence_5",
+      "passed": true
+    },
+    {
+      "name": "3F2_recurrence_6",
+      "passed": true
+    },
+    {
+      "name": "3F2_recurrence_7",
+      "passed": true
+    },
+    {
+      "name": "cycle_nested_commutator_m2",
+      "passed": true
+    },
+    {
+      "name": "cycle_nested_commutator_m3",
+      "passed": true
+    },
+    {
+      "name": "cycle_nested_commutator_m4",
+      "passed": true
+    },
+    {
+      "name": "cycle_beta_product_N3_r1",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N3_r2",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N4_r1",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N4_r3",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N5_r1",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N5_r2",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N5_r3",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "cycle_beta_product_N5_r4",
+      "passed": true,
+      "kind": "70-digit numerical identity check"
+    },
+    {
+      "name": "physical_negative_divisor_N3",
+      "passed": true
+    },
+    {
+      "name": "full_cut_rates_N3",
+      "passed": true,
+      "number_of_rates": 12,
+      "interval_precision": 60
+    },
+    {
+      "name": "physical_negative_divisor_N4",
+      "passed": true
+    },
+    {
+      "name": "full_cut_rates_N4",
+      "passed": true,
+      "number_of_rates": 82,
+      "interval_precision": 60
+    },
+    {
+      "name": "physical_negative_divisor_N5",
+      "passed": true
+    },
+    {
+      "name": "full_cut_rates_N5",
+      "passed": true,
+      "number_of_rates": 729,
+      "interval_precision": 60
+    }
+  ]
+}

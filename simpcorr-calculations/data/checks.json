@@ -1,0 +1,747 @@
+{
+  "all_pass": true,
+  "total_checks": 91,
+  "checks": [
+    {
+      "name": "primitive-census-extra-pi-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "primitive-census-extra-pi-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "primitive-census-extra-pi-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "primitive-census-extra-pi-6",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "primitive-census-extra-pi-8",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "induced-mu2-chi4-pi2-contact-has-two-loops",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "mixed-Wick-same-branch-factor",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "mixed-Wick-cross-branch-factor",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-external-pi-derivative--1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-external-pi-derivative-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-3",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-6",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-7",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-8",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-9",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-10",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-11",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-12",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-13",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-14",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-15",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-16",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-17",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-18",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-19",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-20",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-21",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-22",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-23",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-24",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-25",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-26",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-27",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-28",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-29",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-30",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-31",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-32",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-33",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-34",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-35",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-36",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-37",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-38",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-39",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "H-series-through-weight4-40",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "normalized-W-coefficient-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "normalized-C-coefficient-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "normalized-W-coefficient-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "normalized-C-coefficient-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "normalized-W-coefficient-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "normalized-C-coefficient-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "genus2-quotient-curve",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "genus2-holomorphic-pullback",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "genus2-squarefree",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "genus2-automorphism-minimal-polynomial",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "beta-compact-translation",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "bubble-CISF-exact-cuts",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "physical-word-alphabet-W-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "physical-word-alphabet-W-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "physical-word-alphabet-W-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "physical-word-alphabet-C-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "physical-word-alphabet-C-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "physical-word-alphabet-C-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "MPL-jet-linear-0-0",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.000000000000000037395113346378288789030047366987625637606367628733375350004894776371373804"
+    },
+    {
+      "name": "MPL-jet-quadratic-0-0",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.0000000000000000491173027152681862444643401291462165392803928306481414196405559415209631471"
+    },
+    {
+      "name": "MPL-jet-linear-0-1",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.000000000000000255865431352270669525018114062783703680855269556690795237878831719705555974"
+    },
+    {
+      "name": "MPL-jet-quadratic-0-1",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.000000000000000483538000594607635093868850066761213685537689750961602511224744603705489995"
+    },
+    {
+      "name": "original-W-time-integral-0-N4",
+      "passed": true,
+      "kind": "numerically observed",
+      "convergence": [
+        {
+          "nodes": 40,
+          "value": 0.16841723460182575,
+          "relative_error": 1.608472070266644e-13
+        },
+        {
+          "nodes": 70,
+          "value": 0.16841723460179786,
+          "relative_error": 4.7792715202594956e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.16841723460180028,
+          "relative_error": 9.558543040518991e-15
+        }
+      ]
+    },
+    {
+      "name": "exact-C-compact-form-0-N4",
+      "passed": true,
+      "kind": "numerically observed"
+    },
+    {
+      "name": "nonzero-full-W-C-0-N4",
+      "passed": true,
+      "kind": "numerically observed",
+      "W": "0.168417234601798678625571481904604776305271327264910802168152703535800027178",
+      "C": "3.08526225454376757829544770088711969511110408003481587647330003006314244173"
+    },
+    {
+      "name": "original-W-time-integral-0-N5",
+      "passed": true,
+      "kind": "numerically observed",
+      "convergence": [
+        {
+          "nodes": 40,
+          "value": 0.18459995315605798,
+          "relative_error": 3.0699388469826074e-11
+        },
+        {
+          "nodes": 70,
+          "value": 0.18459995316172376,
+          "relative_error": 7.2170529121587e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.1845999531617278,
+          "relative_error": 1.4734816362324014e-14
+        }
+      ]
+    },
+    {
+      "name": "exact-C-compact-form-0-N5",
+      "passed": true,
+      "kind": "numerically observed"
+    },
+    {
+      "name": "nonzero-full-W-C-0-N5",
+      "passed": true,
+      "kind": "numerically observed",
+      "W": "0.184599953161725079329354180475220108631300674678736663498165792076902980465",
+      "C": "3.42244870679872825476075649289713720277185368494911081209559765830561062522"
+    },
+    {
+      "name": "MPL-jet-linear-1-0",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.0000000000000000353064147906230447933269471651472477408051237702523779751147315559052858635"
+    },
+    {
+      "name": "MPL-jet-quadratic-1-0",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.0000000000000000468306432897121732500525243914627652410770590113692016525887096712772523429"
+    },
+    {
+      "name": "MPL-jet-linear-1-1",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.000000000000000234522393787656460547330075673698025859587496014681954653596530300743119622"
+    },
+    {
+      "name": "MPL-jet-quadratic-1-1",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.000000000000000476697558076291431960579010883622311788334909015590854270237618807036628472"
+    },
+    {
+      "name": "original-W-time-integral-1-N4",
+      "passed": true,
+      "kind": "numerically observed",
+      "convergence": [
+        {
+          "nodes": 40,
+          "value": 0.1796148971272975,
+          "relative_error": 8.808110214653207e-15
+        },
+        {
+          "nodes": 70,
+          "value": 0.17961489712729817,
+          "relative_error": 5.0994322295360675e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.17961489712730078,
+          "relative_error": 9.42622321217273e-15
+        }
+      ]
+    },
+    {
+      "name": "exact-C-compact-form-1-N4",
+      "passed": true,
+      "kind": "numerically observed"
+    },
+    {
+      "name": "nonzero-full-W-C-1-N4",
+      "passed": true,
+      "kind": "numerically observed",
+      "W": "0.179614897127299072379076936737195322511157687789239678365151613593920025274",
+      "C": "3.43897435592410169612818012737741903236085230332026364297276740175170810009"
+    },
+    {
+      "name": "original-W-time-integral-1-N5",
+      "passed": true,
+      "kind": "numerically observed",
+      "convergence": [
+        {
+          "nodes": 40,
+          "value": 0.19305638808953451,
+          "relative_error": 1.0951120803077739e-10
+        },
+        {
+          "nodes": 70,
+          "value": 0.19305638811067494,
+          "relative_error": 7.332232671759971e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.19305638811067924,
+          "relative_error": 1.4952003879667395e-14
+        }
+      ]
+    },
+    {
+      "name": "exact-C-compact-form-1-N5",
+      "passed": true,
+      "kind": "numerically observed"
+    },
+    {
+      "name": "nonzero-full-W-C-1-N5",
+      "passed": true,
+      "kind": "numerically observed",
+      "W": "0.193056388110676364686130096476022236047798649068676972574235188874087085409",
+      "C": "3.74297827235500264568878923735602189451467358007147768756101217932171092324"
+    },
+    {
+      "name": "finite-cutoff-Lorentzian-endpoint",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "0.00000014731021642072406369136008493725080053222670000570608574179045901354273127"
+    },
+    {
+      "name": "endpoint-pi-squared-constant",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "genus2-period-nonzero",
+      "passed": true,
+      "kind": "numerically observed",
+      "positive_half_period": "0.950150138988436741503057654421052989511485099278265817743116776838965064545",
+      "exact": "4^(-1/5)*B(1/5,1/2)/5"
+    }
+  ],
+  "numerical_samples": [
+    {
+      "sample": 0,
+      "N": 4,
+      "k": "1.2",
+      "q": "1.11803398874989484820458683436563811772030917980576286213544862270526046282",
+      "r": "0.989949493661166534161182106946788654998770312763863651223675816593512734923",
+      "W": "0.168417234601798678625571481904604776305271327264910802168152703535800027178",
+      "C": "3.08526225454376757829544770088711969511110408003481587647330003006314244173",
+      "quadrature": [
+        {
+          "nodes": 40,
+          "value": 0.16841723460182575,
+          "relative_error": 1.608472070266644e-13
+        },
+        {
+          "nodes": 70,
+          "value": 0.16841723460179786,
+          "relative_error": 4.7792715202594956e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.16841723460180028,
+          "relative_error": 9.558543040518991e-15
+        }
+      ]
+    },
+    {
+      "sample": 0,
+      "N": 5,
+      "k": "1.2",
+      "q": "1.11803398874989484820458683436563811772030917980576286213544862270526046282",
+      "r": "0.989949493661166534161182106946788654998770312763863651223675816593512734923",
+      "W": "0.184599953161725079329354180475220108631300674678736663498165792076902980465",
+      "C": "3.42244870679872825476075649289713720277185368494911081209559765830561062522",
+      "quadrature": [
+        {
+          "nodes": 40,
+          "value": 0.18459995315605798,
+          "relative_error": 3.0699388469826074e-11
+        },
+        {
+          "nodes": 70,
+          "value": 0.18459995316172376,
+          "relative_error": 7.2170529121587e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.1845999531617278,
+          "relative_error": 1.4734816362324014e-14
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "N": 4,
+      "k": "1.0",
+      "q": "0.9",
+      "r": "0.8",
+      "W": "0.179614897127299072379076936737195322511157687789239678365151613593920025274",
+      "C": "3.43897435592410169612818012737741903236085230332026364297276740175170810009",
+      "quadrature": [
+        {
+          "nodes": 40,
+          "value": 0.1796148971272975,
+          "relative_error": 8.808110214653207e-15
+        },
+        {
+          "nodes": 70,
+          "value": 0.17961489712729817,
+          "relative_error": 5.0994322295360675e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.17961489712730078,
+          "relative_error": 9.42622321217273e-15
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "N": 5,
+      "k": "1.0",
+      "q": "0.9",
+      "r": "0.8",
+      "W": "0.193056388110676364686130096476022236047798649068676972574235188874087085409",
+      "C": "3.74297827235500264568878923735602189451467358007147768756101217932171092324",
+      "quadrature": [
+        {
+          "nodes": 40,
+          "value": 0.19305638808953451,
+          "relative_error": 1.0951120803077739e-10
+        },
+        {
+          "nodes": 70,
+          "value": 0.19305638811067494,
+          "relative_error": 7.332232671759971e-15
+        },
+        {
+          "nodes": 100,
+          "value": 0.19305638811067924,
+          "relative_error": 1.4952003879667395e-14
+        }
+      ]
+    }
+  ],
+  "source_sha256": "b35d83b2f037001387acc541f0807ed0eeb3e93854928fc607bb345ad82e9b21",
+  "environment": {
+    "python": "3.14.7",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.4.6"
+  },
+  "precision": 75,
+  "word_summary": {
+    "W": [
+      {
+        "order": 0,
+        "word_terms": 11,
+        "positive_words": 10,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k",
+          "k+q",
+          "k+q-r",
+          "k+r",
+          "k+r-q"
+        ]
+      },
+      {
+        "order": 1,
+        "word_terms": 40,
+        "positive_words": 39,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k",
+          "k+q",
+          "k+q-r",
+          "k+r",
+          "k+r-q"
+        ]
+      },
+      {
+        "order": 2,
+        "word_terms": 104,
+        "positive_words": 103,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k",
+          "k+q",
+          "k+q-r",
+          "k+r",
+          "k+r-q"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "order": 0,
+        "word_terms": 5,
+        "positive_words": 4,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k"
+        ]
+      },
+      {
+        "order": 1,
+        "word_terms": 16,
+        "positive_words": 15,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k"
+        ]
+      },
+      {
+        "order": 2,
+        "word_terms": 38,
+        "positive_words": 37,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k"
+        ]
+      }
+    ]
+  },
+  "exact_scope": "Original S <pi^2> at muplus^2, one fixed spatial loop; complete Dirichlet W and SK C, profiles unexpanded or through alpha2.",
+  "absence_verdict": "Bubble mixed-image functions are missing from C by CISF. Elliptic and genus2 geometry both survive C. No new beyond-CISF geometric absence is claimed.",
+  "limits": [
+    "No spatial loop integral or nonlinear curvature conversion.",
+    "The primary bubble has h=e=0 exactly, not a truncated alpha mode.",
+    "Scalar word data retain lower lengths and Gamma/phase constants."
+  ]
+}

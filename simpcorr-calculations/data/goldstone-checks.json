@@ -1,0 +1,1662 @@
+{
+  "all_pass": true,
+  "total_checks": 17,
+  "checks": [
+    {
+      "name": "exact-C-Green-plus-boundary-phase-identity",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "original-U-protected-locus",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "original-B-same-point-cut-zero",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "original-B-same-point-connected-nonzero",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "original-U-same-point-cut-nonzero",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-Legendre-cross-derived",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-Legendre-and-Green-delta-cancel",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "native-Bessel-vs-mpmath-K0",
+      "passed": true,
+      "kind": "numerically observed",
+      "maximum_relative_error": 6.375351632703795e-16
+    },
+    {
+      "name": "native-Bessel-vs-mpmath-K1",
+      "passed": true,
+      "kind": "numerically observed",
+      "maximum_relative_error": 2.779226387797419e-16
+    },
+    {
+      "name": "native-Bessel-vs-mpmath-I0",
+      "passed": true,
+      "kind": "numerically observed",
+      "maximum_relative_error": 6.661338147749274e-16
+    },
+    {
+      "name": "native-Bessel-vs-mpmath-I1",
+      "passed": true,
+      "kind": "numerically observed",
+      "maximum_relative_error": 3.659420265842244e-16
+    },
+    {
+      "name": "complete-exchange-convergence-U",
+      "passed": true,
+      "kind": "numerically observed",
+      "W_relative_change": 2.0802019925609543e-15,
+      "Q_relative_change": 3.053622692871122e-15
+    },
+    {
+      "name": "complete-exchange-nonzero-U",
+      "passed": true,
+      "kind": "numerically observed"
+    },
+    {
+      "name": "ten-partitions-and24-slots-U",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "complete-exchange-convergence-B",
+      "passed": true,
+      "kind": "numerically observed",
+      "W_relative_change": 2.874607049426074e-12,
+      "Q_relative_change": 3.0837769113079396e-15
+    },
+    {
+      "name": "complete-exchange-nonzero-B",
+      "passed": true,
+      "kind": "numerically observed"
+    },
+    {
+      "name": "ten-partitions-and24-slots-B",
+      "passed": true,
+      "kind": "symbolically verified"
+    }
+  ],
+  "exact_source_identity": "C_normalized=-[2/pi*sin(pi*(alpha+beta+h)/2)]W_positive_Green+[4/pi*sin(pi*alpha/2)*cos(pi*beta/2)]Q.",
+  "exact_U": "At h=-1,alpha=1,beta=0, C_normalized=4Q/pi, with the full completed Green sector absent.",
+  "exact_B": "At h=-1,alpha=1,beta=-1, C_normalized=2W_positive_Green/pi. Thus no W geometric sector is selectively absent in this matched control.",
+  "geometry_scope": "No independent geometric W-class or full geometric independence from the proper product is certified by this numeric/source calculation.",
+  "numerical": {
+    "U": [
+      {
+        "nodes": 28,
+        "alpha": 1,
+        "beta": 0,
+        "h": -1,
+        "W_positive_Green": -1.280912498884292,
+        "Q": 0.1272530970161845,
+        "uncut_factor": 0.0,
+        "cut_factor": 1.2732395447351628,
+        "C_normalized": 0.16202367531102627,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.3675195500175078,
+            "boundary_product": 0.01330126899901045,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 0.43617464494352826,
+            "boundary_product": -0.04574051654000931,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.06118530063044954,
+            "boundary_product": 0.02177931842952439,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -0.3645534632480148,
+            "boundary_product": 0.04167419729681862,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -0.6601885777285933,
+            "boundary_product": 0.04320661678197639,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -0.6368130808750321,
+            "boundary_product": 0.08858468633608314,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.0007347124292083757,
+            "boundary_product": -0.008119217598545366,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.19147386826473073,
+            "boundary_product": -0.022374043409585872,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.14693503477658476,
+            "boundary_product": -0.009017711294108102,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.0340292132012535,
+            "boundary_product": 0.003958498015020156,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      },
+      {
+        "nodes": 44,
+        "alpha": 1,
+        "beta": 0,
+        "h": -1,
+        "W_positive_Green": -1.280902176154897,
+        "Q": 0.12725149689727883,
+        "uncut_factor": 0.0,
+        "cut_factor": 1.2732395447351628,
+        "C_normalized": 0.16202163797635927,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.3675155471379063,
+            "boundary_product": 0.013299262736208267,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 0.4361768663297174,
+            "boundary_product": -0.04574044841577372,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.061186413934188,
+            "boundary_product": 0.021780272889045223,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -0.364552517673119,
+            "boundary_product": 0.041671618583348585,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -0.6601725606941888,
+            "boundary_product": 0.043205241533017094,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -0.6368176098569767,
+            "boundary_product": 0.08858587041876696,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.0007348057386419998,
+            "boundary_product": -0.008118149110097327,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.19146848285894325,
+            "boundary_product": -0.022373747097259488,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.14693320677337848,
+            "boundary_product": -0.009016524178468922,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.03402911144080062,
+            "boundary_product": 0.003958099538492146,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      },
+      {
+        "nodes": 64,
+        "alpha": 1,
+        "beta": 0,
+        "h": -1,
+        "W_positive_Green": -1.2809021761487875,
+        "Q": 0.12725149689448012,
+        "uncut_factor": 0.0,
+        "cut_factor": 1.2732395447351628,
+        "C_normalized": 0.16202163797279584,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.3675155471378979,
+            "boundary_product": 0.013299262726682701,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 0.43617686632960523,
+            "boundary_product": -0.045740448422937674,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.06118641393430481,
+            "boundary_product": 0.021780272888327557,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -0.36455251767368324,
+            "boundary_product": 0.04167161858941937,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -0.6601725606889404,
+            "boundary_product": 0.04320524152372025,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -0.6368176098557872,
+            "boundary_product": 0.08858587042948311,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.0007348057389894233,
+            "boundary_product": -0.008118149105240538,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.1914684828596286,
+            "boundary_product": -0.022373747098084425,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.14693320677301613,
+            "boundary_product": -0.009016524172355817,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.03402911144058654,
+            "boundary_product": 0.003958099535465594,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      },
+      {
+        "nodes": 88,
+        "alpha": 1,
+        "beta": 0,
+        "h": -1,
+        "W_positive_Green": -1.2809021761487902,
+        "Q": 0.1272514968944805,
+        "uncut_factor": 0.0,
+        "cut_factor": 1.2732395447351628,
+        "C_normalized": 0.16202163797279634,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.36751554713789725,
+            "boundary_product": 0.013299262726682732,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 0.43617686632960784,
+            "boundary_product": -0.04574044842293785,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.06118641393430555,
+            "boundary_product": 0.02178027288832764,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -0.3645525176736841,
+            "boundary_product": 0.04167161858941952,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -0.6601725606889415,
+            "boundary_product": 0.04320524152372039,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -0.6368176098557906,
+            "boundary_product": 0.08858587042948346,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.0007348057389896731,
+            "boundary_product": -0.008118149105240604,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.19146848285962906,
+            "boundary_product": -0.022373747098084516,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.1469332067730158,
+            "boundary_product": -0.009016524172355865,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.03402911144058637,
+            "boundary_product": 0.003958099535465611,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "nodes": 28,
+        "alpha": 1,
+        "beta": -1,
+        "h": -1,
+        "W_positive_Green": -3.7362861908748117,
+        "Q": 1.0080659951639017,
+        "uncut_factor": -0.6366197723675814,
+        "cut_factor": 7.796343665038751e-17,
+        "C_normalized": -2.3785936643348604,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.6646933897026335,
+            "boundary_product": 0.09890066962456291,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 1.7766381466029588,
+            "boundary_product": -0.47078992808656667,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.3924202606430009,
+            "boundary_product": 0.17318072226647177,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -1.0456907955116315,
+            "boundary_product": 0.29851950379435305,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -1.713532859674819,
+            "boundary_product": 0.3146325598423147,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -2.6939581607739553,
+            "boundary_product": 0.8157177771792519,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.10273562569813854,
+            "boundary_product": -0.04748844615003823,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.504175918244275,
+            "boundary_product": -0.11937871744669014,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.4010293062562866,
+            "boundary_product": -0.07659288093679018,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.01056972137043033,
+            "boundary_product": 0.021364735077032664,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      },
+      {
+        "nodes": 44,
+        "alpha": 1,
+        "beta": -1,
+        "h": -1,
+        "W_positive_Green": -3.736266333500674,
+        "Q": 1.008057508181404,
+        "uncut_factor": -0.6366197723675814,
+        "cut_factor": 7.796343665038751e-17,
+        "C_normalized": -2.378581022737857,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.6646843123978068,
+            "boundary_product": 0.09888575167792543,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 1.776637878073058,
+            "boundary_product": -0.47078926246292485,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.3924211696575296,
+            "boundary_product": 0.17318830869752022,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -1.045686835092392,
+            "boundary_product": 0.29850103205552814,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -1.7135090560613375,
+            "boundary_product": 0.3146225444402894,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -2.693959853554876,
+            "boundary_product": 0.8157286787068573,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.10273392154894175,
+            "boundary_product": -0.04748219674343347,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.5041675452822598,
+            "boundary_product": -0.1193771363811351,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.40102429093939934,
+            "boundary_product": -0.07658279622658325,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.010568742580390575,
+            "boundary_product": 0.02136258441736031,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      },
+      {
+        "nodes": 64,
+        "alpha": 1,
+        "beta": -1,
+        "h": -1,
+        "W_positive_Green": -3.736266333305966,
+        "Q": 1.0080575081651904,
+        "uncut_factor": -0.6366197723675814,
+        "cut_factor": 7.796343665038751e-17,
+        "C_normalized": -2.378581022613902,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.6646843123819484,
+            "boundary_product": 0.09888575160709871,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 1.7766378779071759,
+            "boundary_product": -0.47078926253666187,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.39242116961364876,
+            "boundary_product": 0.17318830869181337,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -1.0456868350435218,
+            "boundary_product": 0.298501032099014,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -1.7135090560218083,
+            "boundary_product": 0.3146225443725892,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -2.693959853316335,
+            "boundary_product": 0.8157286788055356,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.10273392154446263,
+            "boundary_product": -0.047482196715026605,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.5041675452722355,
+            "boundary_product": -0.11937713638553664,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.4010242909261205,
+            "boundary_product": -0.07658279617466082,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.010568742578698692,
+            "boundary_product": 0.021362584401025456,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      },
+      {
+        "nodes": 88,
+        "alpha": 1,
+        "beta": -1,
+        "h": -1,
+        "W_positive_Green": -3.7362663332952257,
+        "Q": 1.0080575081651935,
+        "uncut_factor": -0.6366197723675814,
+        "cut_factor": 7.796343665038751e-17,
+        "C_normalized": -2.3785810226070647,
+        "partitions": [
+          {
+            "root": [
+              1,
+              2,
+              3
+            ],
+            "q": 3.0,
+            "W_positive_Green": -0.6646843123811217,
+            "boundary_product": 0.09888575160709893,
+            "derivative_slot_coefficients": {
+              "0,1": -162,
+              "0,2": 0,
+              "0,3": 192,
+              "1,2": 0,
+              "1,3": -30,
+              "2,3": 0
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              4
+            ],
+            "q": 3.7416573867739413,
+            "W_positive_Green": 1.776637877897823,
+            "boundary_product": -0.4707892625366638,
+            "derivative_slot_coefficients": {
+              "0,1": -52,
+              "0,2": 88,
+              "0,3": -20,
+              "1,2": -28,
+              "1,3": 4,
+              "2,3": 8
+            }
+          },
+          {
+            "root": [
+              1,
+              2,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.3924211696111921,
+            "boundary_product": 0.17318830869181404,
+            "derivative_slot_coefficients": {
+              "0,1": -28,
+              "0,2": 8,
+              "0,3": 16,
+              "1,2": 16,
+              "1,3": 4,
+              "2,3": -16
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              4
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": -1.0456868350408353,
+            "boundary_product": 0.2985010320990151,
+            "derivative_slot_coefficients": {
+              "0,1": 24,
+              "0,2": -72,
+              "0,3": 32,
+              "1,2": -3,
+              "1,3": -8,
+              "2,3": 27
+            }
+          },
+          {
+            "root": [
+              1,
+              3,
+              5
+            ],
+            "q": 3.3166247903554,
+            "W_positive_Green": -1.7135090560197102,
+            "boundary_product": 0.3146225443725903,
+            "derivative_slot_coefficients": {
+              "0,1": 308,
+              "0,2": -140,
+              "0,3": -280,
+              "1,2": -56,
+              "1,3": -77,
+              "2,3": 245
+            }
+          },
+          {
+            "root": [
+              1,
+              4,
+              5
+            ],
+            "q": 3.1622776601683795,
+            "W_positive_Green": -2.6939598533029754,
+            "boundary_product": 0.8157286788055388,
+            "derivative_slot_coefficients": {
+              "0,1": -84,
+              "0,2": 6,
+              "0,3": 54,
+              "1,2": 57,
+              "1,3": -21,
+              "2,3": -12
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              4
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": 0.10273392154422378,
+            "boundary_product": -0.04748219671502701,
+            "derivative_slot_coefficients": {
+              "0,1": -136,
+              "0,2": 208,
+              "0,3": 56,
+              "1,2": 40,
+              "1,3": 88,
+              "2,3": -256
+            }
+          },
+          {
+            "root": [
+              2,
+              3,
+              5
+            ],
+            "q": 2.449489742783178,
+            "W_positive_Green": 0.50416754527181,
+            "boundary_product": -0.11937713638553711,
+            "derivative_slot_coefficients": {
+              "0,1": -480,
+              "0,2": 480,
+              "0,3": 320,
+              "1,2": 120,
+              "1,3": 280,
+              "2,3": -720
+            }
+          },
+          {
+            "root": [
+              2,
+              4,
+              5
+            ],
+            "q": 3.605551275463989,
+            "W_positive_Green": 0.40102429092536623,
+            "boundary_product": -0.07658279617466122,
+            "derivative_slot_coefficients": {
+              "0,1": 192,
+              "0,2": 156,
+              "0,3": -216,
+              "1,2": -336,
+              "1,3": 120,
+              "2,3": 84
+            }
+          },
+          {
+            "root": [
+              3,
+              4,
+              5
+            ],
+            "q": 2.23606797749979,
+            "W_positive_Green": -0.010568742578613968,
+            "boundary_product": 0.02136258440102555,
+            "derivative_slot_coefficients": {
+              "0,1": 99,
+              "0,2": 72,
+              "0,3": -162,
+              "1,2": -297,
+              "1,3": 144,
+              "2,3": 144
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "torch_version": "2.14.0",
+  "precision": "float64 quadratures,45-digit special-function reference",
+  "source_sha256": "81b377c4964ad418e66683cde49b50b10c54bdce1e9dd2a736a22e4b3048bb4b",
+  "limitations": [
+    "The exact contour identity inherits the declared physical conventions of083.",
+    "All10 external partitions and24 odd slots are newly assembled numerically.",
+    "These comparisons are not interval error bounds.",
+    "Full finite-h geometric classification and target independence remain open."
+  ]
+}

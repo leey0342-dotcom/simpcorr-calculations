@@ -1,0 +1,426 @@
+{
+  "all_pass": true,
+  "total_checks": 37,
+  "checks": [
+    {
+      "name": "3F2-all-coefficient-inhomogeneous-recurrence",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-elliptic-homogeneous-gauge",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "no-rational-particular-after-local-valuations",
+      "passed": true,
+      "kind": "symbolically verified",
+      "polynomial_equations": [
+        "100*B - 81",
+        "-64*A - 385*B + 324",
+        "209*A + 551*B - 486",
+        "-226*A - 347*B + 324",
+        "81*A + 81*B - 81"
+      ]
+    },
+    {
+      "name": "origin-leading-factor",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "unit-point-leading-factor",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "infinity-leading-factor",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "Legendre-contiguity-gauge",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "four-null-one-hard-physical-momenta",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "unique-hard-selected-threshold",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "complete-leading-root-slot-coefficient",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "complete-six-partition-eighteen-slot-soft-coefficient",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "unique-q45-coefficient-in-full-soft-sum",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "independent-four-soft-and-two-hard-local-coordinates",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-0",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-1",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-2",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-3",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-4",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-5",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-6",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-7",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "root-and-leaf-Mellin-parity-8",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "odd-extension-excluded-by-central-involution",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "complete-contact-soft-indicial-nilpotents",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "Lauricella-all-coefficient-PDE-recurrence",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "complete-contact-jet-central-minus-one",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "complete-contact-Frobenius-rank-count",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "all-half-integer-Gauss-contiguity",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "exact-all-soft-orders-recurrence-inverse",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "all-order-Green-particular-coefficient",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "Green-particular-leading-source",
+      "passed": true,
+      "kind": "symbolically verified"
+    },
+    {
+      "name": "independent-J-eight-double-time-integral",
+      "passed": true,
+      "kind": "numerically observed",
+      "exact_hypergeometric_value": "6366.2528197517686910301858827058092570390830444690924729731246847",
+      "convergence": [
+        {
+          "nodes": 50,
+          "value": 6366.252524998006,
+          "relative_error": 4.629941201896394e-08,
+          "derivative_Green_integral": 28648.135920247187,
+          "J2_8": 153.6266766477048
+        },
+        {
+          "nodes": 80,
+          "value": 6366.252801805584,
+          "relative_error": 2.8189557395517545e-09,
+          "derivative_Green_integral": 28648.13758119342,
+          "J2_8": 153.62667664770194
+        },
+        {
+          "nodes": 120,
+          "value": 6366.252818156446,
+          "relative_error": 2.5059055517830587e-10,
+          "derivative_Green_integral": 28648.137679299627,
+          "J2_8": 153.6266766477023
+        }
+      ]
+    },
+    {
+      "name": "independent-leading-soft-factor36",
+      "passed": true,
+      "kind": "numerically observed",
+      "relative_error": 3.345184129699419e-10
+    },
+    {
+      "name": "independent-other-partition-seed",
+      "passed": true,
+      "kind": "numerically observed",
+      "exact_J2_8": "153.6266766477019625431425432104776530154212314675262247998847562",
+      "relative_error": 2.220446049250313e-15
+    },
+    {
+      "name": "two-K0-Mellin-moment-1",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "3.086059517371934592928803737607636075121813895926482114040928497e-65"
+    },
+    {
+      "name": "two-K0-Mellin-moment-3",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "1.4836824602749685542926941046190558053470259115031164009812156236e-67"
+    },
+    {
+      "name": "two-K0-Mellin-moment-9",
+      "passed": true,
+      "kind": "numerically observed",
+      "absolute_error": "1.1869459682199748434341552836952446442776207292024931207849724989e-66"
+    }
+  ],
+  "exact_parameters": "Original U: h=-1,alpha=1,beta=0; complete C=4Q/pi; complete W contains its positive-Green sector with nonzero physical phase.",
+  "soft_coefficient": "Coefficient of k1^2 k2^2 k4^2 log(k1)log(k2)log(k4), with four external norms soft and leg5 hard, contains36*k^2*T12*J8(k,q45). T12=q45^2 det(p1,p2,p3)(p3.p1-p3.p2).",
+  "exact_J": "J8=2^7 Gamma(9/2)^2 q^-9*pi/(2k^3)*2F1(3/2,3/2;1;z)-2^10 Gamma(6)^2/(81k^12)*3F2(1,6,6;11/2,11/2;z),z=q^2/k^2.",
+  "nonsplit_equation": "[(theta+9/2)^2-z(theta+6)^2]G=81/4; no rational or algebraic particular solution. Homogeneous gauge gives theta^2-z(theta+3/2)^2, the irreducible Legendre rank2 system.",
+  "full_C_field_obstruction": "Every formal four-soft coefficient of every full-C contact term lies in the PV field generated by algebraic/logarithmic functions and at most second Mellin jets of rank2 Legendre modules. Their unipotent radical has even central parity. The non-split1-by-V extension detected in W has odd radical and cannot be in that field, including finite algebraic extensions.",
+  "complete_contact_systems": {
+    "root": "F_C^3(9/2,9/2;1,1,1),rank8,then physical mass derivatives",
+    "leaf": "F_C^2(3/2,3/2;1,1),rank4",
+    "PDE": "theta_i^2 F=x_i(Theta+a)(Theta+b)F; Theta=sum theta_i",
+    "full_branch_soft_closure": "The full resonant Frobenius basis has square-zero soft residues N_i. With one hard ratio left, the leading operator is theta_z^2-z(theta_z+a+sum N_i)(theta_z+b+sum N_i); every diagonal block is the same rank2 Legendre module. All higher soft coefficients follow by integer contiguity. This includes all branches, not just termwise expansion of physical K0."
+  },
+  "physical_witness": {
+    "momenta": [
+      [
+        "1",
+        "I",
+        "0"
+      ],
+      [
+        "1",
+        "-I",
+        "0"
+      ],
+      [
+        "-3",
+        "5*I",
+        "4"
+      ],
+      [
+        "1 - (1 + sqrt(2)*I/2)**2",
+        "I*(1 + (1 + sqrt(2)*I/2)**2)",
+        "2 + sqrt(2)*I"
+      ],
+      [
+        "(1 + sqrt(2)*I/2)**2",
+        "-5*I - I*(1 + (1 + sqrt(2)*I/2)**2)",
+        "-6 - sqrt(2)*I"
+      ]
+    ],
+    "norm_squared": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-8"
+    ],
+    "internal_pair_norms": {
+      "(1, 2)": "4",
+      "(1, 3)": "-16",
+      "(1, 4)": "-2 - 4*sqrt(2)*I",
+      "(1, 5)": "6 + 4*sqrt(2)*I",
+      "(2, 3)": "4",
+      "(2, 4)": "4",
+      "(2, 5)": "-20",
+      "(3, 4)": "-2 + 4*sqrt(2)*I",
+      "(3, 5)": "6 - 4*sqrt(2)*I",
+      "(4, 5)": "-8"
+    },
+    "T12": "-640*I"
+  },
+  "complete_soft_coefficient": [
+    {
+      "root": [
+        1,
+        2,
+        3
+      ],
+      "leaf": [
+        4,
+        5
+      ],
+      "q_squared": "-8",
+      "T0": "-640*I",
+      "T1": "0",
+      "surviving_slots": 2,
+      "seed": "36*k^2*T0*J(8,2)"
+    },
+    {
+      "root": [
+        1,
+        3,
+        4
+      ],
+      "leaf": [
+        2,
+        5
+      ],
+      "q_squared": "-20",
+      "T0": "480*sqrt(2) - 1680*I",
+      "T1": "0",
+      "surviving_slots": 2,
+      "seed": "36*k^2*T0*J(8,2)"
+    },
+    {
+      "root": [
+        1,
+        3,
+        5
+      ],
+      "leaf": [
+        2,
+        4
+      ],
+      "q_squared": "4",
+      "T0": "-160*sqrt(2) - 1200*I",
+      "T1": "320*sqrt(2) - 1440*I",
+      "surviving_slots": 4,
+      "seed": "[4*k^2*T0*(9+theta_k)-4*q^2*T1*theta_k]J(2,8)"
+    },
+    {
+      "root": [
+        2,
+        3,
+        4
+      ],
+      "leaf": [
+        1,
+        5
+      ],
+      "q_squared": "6 + 4*sqrt(2)*I",
+      "T0": "68*sqrt(2) + 136*I",
+      "T1": "0",
+      "surviving_slots": 2,
+      "seed": "36*k^2*T0*J(8,2)"
+    },
+    {
+      "root": [
+        2,
+        3,
+        5
+      ],
+      "leaf": [
+        1,
+        4
+      ],
+      "q_squared": "-2 - 4*sqrt(2)*I",
+      "T0": "140*sqrt(2) - 376*I",
+      "T1": "-368*sqrt(2) - 992*I",
+      "surviving_slots": 4,
+      "seed": "[4*k^2*T0*(9+theta_k)-4*q^2*T1*theta_k]J(2,8)"
+    },
+    {
+      "root": [
+        3,
+        4,
+        5
+      ],
+      "leaf": [
+        1,
+        2
+      ],
+      "q_squared": "4",
+      "T0": "64*sqrt(2) + 320*I",
+      "T1": "208*sqrt(2) - 256*I",
+      "surviving_slots": 4,
+      "seed": "[4*k^2*T0*(9+theta_k)-4*q^2*T1*theta_k]J(2,8)"
+    }
+  ],
+  "numerical_J": [
+    {
+      "nodes": 50,
+      "value": 6366.252524998006,
+      "relative_error": 4.629941201896394e-08,
+      "derivative_Green_integral": 28648.135920247187,
+      "J2_8": 153.6266766477048
+    },
+    {
+      "nodes": 80,
+      "value": 6366.252801805584,
+      "relative_error": 2.8189557395517545e-09,
+      "derivative_Green_integral": 28648.13758119342,
+      "J2_8": 153.62667664770194
+    },
+    {
+      "nodes": 120,
+      "value": 6366.252818156446,
+      "relative_error": 2.5059055517830587e-10,
+      "derivative_Green_integral": 28648.137679299627,
+      "J2_8": 153.6266766477023
+    }
+  ],
+  "two_K_moments": [
+    {
+      "lambda_value": "1.0",
+      "value": "1.6937234288840788390273673728036176897286303237704543199954614735"
+    },
+    {
+      "lambda_value": "3.0",
+      "value": "0.095480856203441454101859531293656465077445222237247853540959343144"
+    },
+    {
+      "lambda_value": "9.0",
+      "value": "0.79676504417169097282505706529056271664582368982782723925477777062"
+    }
+  ],
+  "source_sha256": "e2fbdf7511efd715ba93e49eea664b4f0a60a86d7a2b9b2287d10d5ceff8627d",
+  "scope": "Exact full-function nonmembership certificate via an all-coefficient controlled soft degeneration. The missing witness is an elliptic extension, not removal of every elliptic period or a global canonical scalar-letter basis. The generic full W need not have only elliptic geometry.",
+  "proof_status": "Analytic contact-field and specialization arguments in the paper are essential; finite numerical checks alone do not prove the Tannakian exclusion."
+}

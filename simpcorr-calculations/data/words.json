@@ -1,0 +1,1823 @@
+{
+  "convention": "All retained word lengths; Gamma/zeta/phase constants explicit; rational physical prefactors stripped.",
+  "jets": {
+    "W": [
+      [
+        {
+          "word": [],
+          "coefficient": "-zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q"
+          ],
+          "coefficient": "2"
+        }
+      ],
+      [
+        {
+          "word": [],
+          "coefficient": "2*gamma_E*zeta2 + iPi*zeta2 + 2*zeta3"
+        },
+        {
+          "word": [
+            "b"
+          ],
+          "coefficient": "2*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "-6"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+q",
+            "b"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "k+q-r"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "k+r-q"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        }
+      ],
+      [
+        {
+          "word": [],
+          "coefficient": "-2*gamma_E**2*zeta2 - 2*gamma_E*iPi*zeta2 - 4*gamma_E*zeta3 - iPi**2*zeta2/2 - 2*iPi*zeta3 - 29*zeta4/4"
+        },
+        {
+          "word": [
+            "b"
+          ],
+          "coefficient": "-4*gamma_E*zeta2 - 2*iPi*zeta2 - 4*zeta3"
+        },
+        {
+          "word": [
+            "b",
+            "b"
+          ],
+          "coefficient": "4*gamma_E**2 + 4*gamma_E*iPi + iPi**2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "12*gamma_E + 6*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "14"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4*gamma_E**2 + 4*gamma_E*iPi + iPi**2 + 4*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-4*gamma_E**2 - 4*gamma_E*iPi - iPi**2 - 4*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "b",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+q-r",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-4*gamma_E**2 - 4*gamma_E*iPi - iPi**2 - 4*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "b",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "b",
+            "k+r-q",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "b"
+          ],
+          "coefficient": "4*gamma_E**2 + 4*gamma_E*iPi + iPi**2 + 4*zeta2"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k"
+          ],
+          "coefficient": "-4*gamma_E**2 - 4*gamma_E*iPi - iPi**2 - 4*zeta2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b"
+          ],
+          "coefficient": "8*gamma_E + 4*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k"
+          ],
+          "coefficient": "-8*gamma_E - 4*iPi"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "k",
+            "b"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "k",
+            "g-k"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "k+q",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E**2 - 4*gamma_E*iPi - iPi**2 - 4*zeta2"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "b",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "b"
+          ],
+          "coefficient": "-8*gamma_E - 4*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "b",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "k+q",
+            "b"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "k+q",
+            "k+q-r"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "k+q-r"
+          ],
+          "coefficient": "8*gamma_E + 4*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r"
+          ],
+          "coefficient": "4*gamma_E**2 + 4*gamma_E*iPi + iPi**2 + 4*zeta2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "b",
+            "k+q-r"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "k+q-r",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+q",
+            "k+q-r",
+            "k+q-r",
+            "k+q-r"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E**2 - 4*gamma_E*iPi - iPi**2 - 4*zeta2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "b"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-4*gamma_E - 2*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "b",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "-2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "b"
+          ],
+          "coefficient": "-8*gamma_E - 4*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "b",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "k+r",
+            "b"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "k+r",
+            "k+r-q"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "k+r-q"
+          ],
+          "coefficient": "8*gamma_E + 4*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q"
+          ],
+          "coefficient": "4*gamma_E**2 + 4*gamma_E*iPi + iPi**2 + 4*zeta2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "b",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "b",
+            "k+r-q"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "4*gamma_E + 2*iPi"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "k+r-q",
+            "b"
+          ],
+          "coefficient": "2"
+        },
+        {
+          "word": [
+            "k+r",
+            "k+r-q",
+            "k+r-q",
+            "k+r-q"
+          ],
+          "coefficient": "2"
+        }
+      ]
+    ],
+    "C": [
+      [
+        {
+          "word": [],
+          "coefficient": "4*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k"
+          ],
+          "coefficient": "4"
+        }
+      ],
+      [
+        {
+          "word": [],
+          "coefficient": "-8*gamma_E*zeta2 + 4*zeta3"
+        },
+        {
+          "word": [
+            "b"
+          ],
+          "coefficient": "-8*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "b"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "-12"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k"
+          ],
+          "coefficient": "8*gamma_E"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "b"
+          ],
+          "coefficient": "8*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k"
+          ],
+          "coefficient": "-8"
+        }
+      ],
+      [
+        {
+          "word": [],
+          "coefficient": "8*gamma_E**2*zeta2 - 8*gamma_E*zeta3 + 8*zeta4"
+        },
+        {
+          "word": [
+            "b"
+          ],
+          "coefficient": "16*gamma_E*zeta2 - 8*zeta3"
+        },
+        {
+          "word": [
+            "b",
+            "b"
+          ],
+          "coefficient": "8*gamma_E**2 + 12*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "24*gamma_E"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "28"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "b",
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-8*gamma_E**2 + 4*zeta2"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "b",
+            "g-k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "b"
+          ],
+          "coefficient": "-8*gamma_E**2 + 4*zeta2"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-8*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "b",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k"
+          ],
+          "coefficient": "8*gamma_E**2 - 4*zeta2"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "8*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "8*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "g-k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "4"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b"
+          ],
+          "coefficient": "-16*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b",
+            "b"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "b",
+            "g-k"
+          ],
+          "coefficient": "-8"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k"
+          ],
+          "coefficient": "16*gamma_E"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k",
+            "b"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "g-k",
+            "g-k"
+          ],
+          "coefficient": "8"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "k",
+            "b"
+          ],
+          "coefficient": "-16"
+        },
+        {
+          "word": [
+            "k",
+            "k",
+            "k",
+            "g-k"
+          ],
+          "coefficient": "16"
+        }
+      ]
+    ]
+  },
+  "summary": {
+    "W": [
+      {
+        "order": 0,
+        "word_terms": 11,
+        "positive_words": 10,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k",
+          "k+q",
+          "k+q-r",
+          "k+r",
+          "k+r-q"
+        ]
+      },
+      {
+        "order": 1,
+        "word_terms": 40,
+        "positive_words": 39,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k",
+          "k+q",
+          "k+q-r",
+          "k+r",
+          "k+r-q"
+        ]
+      },
+      {
+        "order": 2,
+        "word_terms": 104,
+        "positive_words": 103,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k",
+          "k+q",
+          "k+q-r",
+          "k+r",
+          "k+r-q"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "order": 0,
+        "word_terms": 5,
+        "positive_words": 4,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k"
+        ]
+      },
+      {
+        "order": 1,
+        "word_terms": 16,
+        "positive_words": 15,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k"
+        ]
+      },
+      {
+        "order": 2,
+        "word_terms": 38,
+        "positive_words": 37,
+        "alphabet": [
+          "b",
+          "g-k",
+          "k"
+        ]
+      }
+    ]
+  }
+}

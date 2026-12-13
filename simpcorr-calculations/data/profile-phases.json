@@ -1,0 +1,163 @@
+{
+  "jacobian": "-64*r1**3*r3**2*s3",
+  "folded_letters": [
+    {
+      "path": "generic",
+      "profile": "balanced",
+      "r": 1,
+      "dW": 2,
+      "dC": 3
+    },
+    {
+      "path": "h=-alpha",
+      "profile": "balanced",
+      "r": 1,
+      "dW": 2,
+      "dC": 3
+    },
+    {
+      "path": "generic",
+      "profile": "balanced",
+      "r": 2,
+      "dW": 3,
+      "dC": 4
+    },
+    {
+      "path": "h=-alpha",
+      "profile": "balanced",
+      "r": 2,
+      "dW": 3,
+      "dC": 4
+    },
+    {
+      "path": "generic",
+      "profile": "unbalanced",
+      "r": 1,
+      "dW": 2,
+      "dC": 3
+    },
+    {
+      "path": "h=-alpha",
+      "profile": "unbalanced",
+      "r": 1,
+      "dW": 2,
+      "dC": "infinity"
+    },
+    {
+      "path": "generic",
+      "profile": "unbalanced",
+      "r": 2,
+      "dW": 3,
+      "dC": 4
+    },
+    {
+      "path": "h=-alpha",
+      "profile": "unbalanced",
+      "r": 2,
+      "dW": 3,
+      "dC": "infinity"
+    },
+    {
+      "path": "generic",
+      "profile": "compensated",
+      "r": 1,
+      "dW": 2,
+      "dC": "infinity"
+    },
+    {
+      "path": "h=-alpha",
+      "profile": "compensated",
+      "r": 1,
+      "dW": 2,
+      "dC": "infinity"
+    },
+    {
+      "path": "generic",
+      "profile": "compensated",
+      "r": 2,
+      "dW": 3,
+      "dC": "infinity"
+    },
+    {
+      "path": "h=-alpha",
+      "profile": "compensated",
+      "r": 2,
+      "dW": 3,
+      "dC": "infinity"
+    }
+  ],
+  "fermat_cycles": [
+    {
+      "N": 3,
+      "alpha": "1/3",
+      "hodge": [
+        1,
+        0
+      ],
+      "contour_multiplier": 2
+    },
+    {
+      "N": 3,
+      "alpha": "2/3",
+      "hodge": [
+        0,
+        1
+      ],
+      "contour_multiplier": 0
+    },
+    {
+      "N": 4,
+      "alpha": "1/4",
+      "hodge": [
+        2,
+        0
+      ],
+      "contour_multiplier": 0
+    },
+    {
+      "N": 4,
+      "alpha": "3/4",
+      "hodge": [
+        0,
+        2
+      ],
+      "contour_multiplier": 0
+    },
+    {
+      "N": 5,
+      "alpha": "1/5",
+      "hodge": [
+        3,
+        0
+      ],
+      "contour_multiplier": 2
+    },
+    {
+      "N": 5,
+      "alpha": "2/5",
+      "hodge": [
+        2,
+        1
+      ],
+      "contour_multiplier": 0
+    },
+    {
+      "N": 5,
+      "alpha": "3/5",
+      "hodge": [
+        1,
+        2
+      ],
+      "contour_multiplier": 2
+    },
+    {
+      "N": 5,
+      "alpha": "4/5",
+      "hodge": [
+        0,
+        3
+      ],
+      "contour_multiplier": 0
+    }
+  ]
+}
